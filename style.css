@@ -140,9 +140,9 @@ header.scrolled {
 /* --- HERO SECTION --- */
 #hero {
     height: 100vh;
-    background-image: url('Profile.jpeg'); /* İlk Proje Görselini Kullan */
+    background-image: url('temeltas-bina.jpg');
     background-size: cover;
-    background-position: center;
+    background-position: center 30%;
     background-attachment: fixed;
     position: relative;
     display: flex;
@@ -157,7 +157,7 @@ header.scrolled {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(10, 25, 47, 0.75); /* Lacivert karanlık filtre */
+    background: linear-gradient(180deg, rgba(10, 25, 47, 0.55) 0%, rgba(10, 25, 47, 0.75) 100%);
 }
 
 .hero-content {
